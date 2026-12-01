@@ -26,45 +26,45 @@ const Footer = () => {
         <h5>Quick Links</h5>
         <Nav>
 
-         <Nav.Link href="/home and car details">Home/Discovery</Nav.Link>
+         <Nav.Link href="/">Home/Discovery</Nav.Link>
 
-          <Nav.Link href="/luxury cars">Luxury Cars</Nav.Link>
+          <Nav.Link href="/kini">Luxury Cars</Nav.Link>
 
-           <Nav.Link href="/vehicle prices">Vehicle Prices</Nav.Link>
+           <Nav.Link href="/down">Vehicle Prices</Nav.Link>
 
-            <Nav.Link href="/cinema location">Cinema Location</Nav.Link>
+            <Nav.Link href="/calm">Cinema Location</Nav.Link>
 
-             <Nav.Link href="/showtimes">Showtimes</Nav.Link>
+             <Nav.Link href="/miki">Showtimes</Nav.Link>
 </Nav>
         </Col>
 
         <Col>
 <h5>Explore</h5>
 <Nav>
-<Nav.Link href="/about us">About us</Nav.Link>
-<Nav.Link href="/contact us">Contact us</Nav.Link>
-<Nav.Link href="/my account">My Account</Nav.Link>
-<Nav.Link href="/my bookings">My bookings</Nav.Link>
+<Nav.Link href="/About">About us/Discovery</Nav.Link>
+<Nav.Link href="/contact">Contact us</Nav.Link>
+<Nav.Link href="/nana">My Account</Nav.Link>
+<Nav.Link href="/nano">Our Gallery</Nav.Link>
 </Nav>
         </Col>
 
         <Col>
         <h5>Support</h5>
         <Nav>
-        <Nav.Link href="/help center in details">Help Center/Services</Nav.Link>
-<Nav.Link href="/FAQs">FAQs</Nav.Link>
-<Nav.Link href="/booking assistance">Booking Assistance</Nav.Link>
-<Nav.Link href="/cancellation policy">Cancellation Policy</Nav.Link>
+        <Nav.Link href="/help">Help Center/Services</Nav.Link>
+<Nav.Link href="/Faqs">FAQs</Nav.Link>
+<Nav.Link href="/book">Booking Assistance</Nav.Link>
+<Nav.Link href="/lie">Cancellation Policy</Nav.Link>
 </Nav>
         </Col>
 
         <Col>
         <h5>Follow us</h5>
         <Nav>
-        <Nav.Link href="/facebook"><i class="fa-brands fa-facebook"></i>Facebook</Nav.Link>
-<Nav.Link href="/instagram"><i class="fa-brands fa-instagram"></i>Instagram</Nav.Link>
-<Nav.Link href="/x(twitter)"><i class="fa-brands fa-x-twitter"></i>X(Twitter)</Nav.Link>
-<Nav.Link href="/Youtube"><i class="fa-brands fa-youtube"></i>Youtube</Nav.Link>
+        <Nav.Link href="/https://www.facebook.com/filmoneng/" target='-blank'><i class="fa-brands fa-facebook"></i>Facebook</Nav.Link>
+<Nav.Link href="/https://www.instagram.com/filmoneng/" target='-blank'><i class="fa-brands fa-instagram" ></i>Instagram</Nav.Link>
+<Nav.Link href="/https://x.com/filmupdates" target='-blank'><i class="fa-brands fa-x-twitter"></i>X(Twitter)</Nav.Link>
+<Nav.Link href="/https://www.youtube.com/movies" target='-blank'><i class="fa-brands fa-youtube"></i>Youtube</Nav.Link>
 </Nav>
         </Col>
         
