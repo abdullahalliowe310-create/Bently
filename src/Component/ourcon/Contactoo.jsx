@@ -334,15 +334,15 @@ const Contactoo = () => {
 
         <div className="contact-socials">
 
-          <a href="#" aria-label="Instagram">
+          <a href="/https://www.facebook.com/filmoneng/" aria-label="Instagram">
             <FaInstagram />
           </a>
 
-          <a href="#" aria-label="Facebook">
+          <a href="/https://www.facebook.com/filmoneng/" target="-blank" aria-label="Facebook">
             <FaFacebookF />
           </a>
 
-          <a href="mailto:info@bently.com" aria-label="Email">
+          <a href="/https://www.facebook.com/filmoneng/" aria-label="Email">
             <FaEnvelope />
           </a>
 

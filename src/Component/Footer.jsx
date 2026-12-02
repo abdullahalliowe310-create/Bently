@@ -32,9 +32,9 @@ const Footer = () => {
 
            <Nav.Link href="/down">Vehicle Prices</Nav.Link>
 
-            <Nav.Link href="/calm">Cinema Location</Nav.Link>
+            <Nav.Link href="/calm">Bently Location</Nav.Link>
 
-             <Nav.Link href="/miki">Showtimes</Nav.Link>
+             <Nav.Link href="/miki">Showroom</Nav.Link>
 </Nav>
         </Col>
 
